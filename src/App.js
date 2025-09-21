@@ -1,10 +1,11 @@
-import React from 'react';
 import './App.css';
+import {ReviewFormModal} from "./components/ReviewFormModal";
 
-function App() {
-  return (
-    <h1>Welcome to Rateit</h1>
-  );
+const App = () => {
+    return (<>
+            <h1>Welcome to Rate-it</h1>
+            <ReviewFormModal/>
+        </>);
 }
 
 export default App;
